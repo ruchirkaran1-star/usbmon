@@ -44,13 +44,13 @@ jobs:
         run: |
           export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/26.1.10909125"
           export ANDROID_NDK_ROOT="$ANDROID_NDK_HOME"
-          cargo apk build --release
+          cargo apk build
 
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: USBMon-Android-APK
-          path: usbmon-source/android/target/release/apk/*.apk
+          path: usbmon-source/android/target/debug/apk/*.apk
           if-no-files-found: error
           retention-days: 30
