@@ -1,0 +1,10 @@
+[package]
+name = "usbmon-host"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1"
+gstreamer = "0.23"
+gstreamer-app = "0.23"
+zbus = "5"
